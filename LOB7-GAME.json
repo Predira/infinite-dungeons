@@ -1,6 +1,6 @@
 {
   "title": "Infinite Dungeons",
-  "description": "Choose from ten heroes for a twenty-stratum descent with up to four players on one screen. Build your hero on the way down: every card belongs to a family, and 3, 6 or 9 ranks of one family unlock tiers that hit much harder or shrug off blows. Eighteen new cards pay off in pairs: set a foe on fire, then blast it with a Wild Firecracker. Pick without thinking and you'll still enjoy a few strata; the deepest ones reward players who build. Six difficulties, from Discovery to Nightmare, and auto-aim for every device. Hook a monster with the Ferrywoman and throw it into its friends, time blows with the Bell Ringer's clappers, or parry with the Seamstress and run two foes through. Expose a monster with your power and let a teammate land the hit for a Duo. Wind-up soldiers guard the Powder Magazine, the Retort Brothers keep watch over Stillwater Bog, and Captain Brain-in-a-Jar waits at Rock Bottom. Collect three scroll fragments to forge a Unique, and fill the Collection with every card, weapon, power, armor and monster you meet. Keyboard, mouse, controllers or touch, in English or French. Dix héros, vingt strates et jusqu’à quatre joueurs sur le même écran. Monte une famille de cartes jusqu’à ses paliers : les dix-huit nouvelles cartes marchent par deux, l’une prépare, l’autre profite. Six difficultés et la visée automatique pour tous.",
+  "description": "Thirteen heroes, four acts, twenty floors and up to four players on one screen. A flying saucer missed its parking spot a thousand years ago and left a hole. No princess, no prophecy: something hums at the bottom, so down you go. Smash through each floor, then the whole team jumps into the hole. Build your hero on the way: every card belongs to a family, and 3, 6 or 9 ranks unlock tiers that hit much harder or shrug off blows. The team shares one deck you can look at any time: lock the cards you love, reroll the rest with the team's gold, and whatever you leave waits in the discard pile for the next reshuffle. Hook a monster with the Ferrywoman, reel in a crowd with The Claw's magnet, parry a boss with The Shogun or kick the crowd into a wall with The Clogger. Each act ends on a real boss, from the Toad King to Captain Brain-in-a-Jar, then everyone grabs a whole hand of loot and an act seal. Monsters grow bigger as they level up, and powers drop in six rarities like weapons. Six difficulties, a calm Normal pace or Turbo, auto-aim and auto-fire for every device, an illustrated Rulebook and a Collection of every card, weapon, power, armor, hero and monster you meet. Keyboard, mouse, controllers or touch, in English or French. Treize héros, quatre actes, vingt étages et jusqu’à quatre joueurs sur le même écran. Un paquet partagé qu’on peut regarder, des familles de cartes à monter, un vrai boss à la fin de chaque acte, puis toute l’équipe saute dans le trou.",
   "entrypoint": "index.html",
   "license": "MIT",
   "genre": [
@@ -20,7 +20,7 @@
     "Second player on the same keyboard: the arrow keys to move (aiming and attacking are automatic), Enter or Right Shift to dodge, / for the power (! on AZERTY), . to pick up (: on AZERTY)",
     "Controller: left stick to move, right stick to aim and attack, RT for the power, LT to dodge, A to pick up, open or revive. Auto-aim for any device: Options, Controls",
     "Touch screen: left thumb to move, right thumb to aim and attack (auto-aim on by default), the buttons beside it to dodge, cast the power and pick up; every menu works by finger",
-    "Card rewards: keep a card or spend shared gold to reroll the unlocked cards",
+    "Card draws: tap a card twice to take it. Lock up to two, then reroll the rest with the team's gold. B or See the deck shows the draw pile, the hands and the discard pile.",
     "Hero screen: C (or Y on a controller) adds an AI companion",
     "Esc or Start: pause. M: mute. F: fullscreen, from the menus",
     "Ferrywoman. Hold Power to hook a foe, step sideways, then release to throw. Hook a colossus to swing around it.",
@@ -30,7 +30,7 @@
     "Deuxième joueur au clavier. Flèches pour bouger, visée et attaque automatiques. Entrée ou Maj droite pour esquiver. Sur AZERTY, ! pour le pouvoir et : pour ramasser. Sur QWERTY, / et .",
     "Manette. Stick gauche pour bouger, stick droit pour viser et attaquer, RT pour le pouvoir, LT pour esquiver, A pour ramasser, ouvrir ou ranimer.",
     "Écran tactile. Le pouce gauche déplace le héros, le droit vise et attaque. Les boutons actionnent l’esquive, le pouvoir et le ramassage. La visée automatique est activée par défaut.",
-    "Cartes. Garde une carte ou dépense l’or de l’équipe pour relancer les cartes non verrouillées.",
+    "Cartes. Touche deux fois une carte pour la prendre. Mets le cadenas sur deux au plus, puis relance les autres avec l’or de l’équipe. B ou Voir le paquet montre la pioche, les mains et la défausse.",
     "Choix du héros. C au clavier ou Y à la manette ajoute un compagnon piloté par le jeu.",
     "Échap ou Start ouvre la pause. M coupe le son. F bascule en plein écran depuis les menus.",
     "Batelière. Maintiens Pouvoir pour accrocher, marche de côté puis relâche pour jeter le monstre. Sur un colosse, c’est toi qui pivotes.",
@@ -47,6 +47,18 @@
     "The Ferrywoman, Bell Ringer and Seamstress, their melee techniques and their sound cues were built by Codex",
     "The Collection book, the stratum map, the corridor between rooms, the weapon drawings and the ink outlines were built by Gemini and reviewed by Codex, two AI agents, from Claude's briefs",
     "The card families and tiers, the six difficulties and auto-aim for all were built by Codex, and the eighteen synergy cards by Gemini, two AI agents, from Claude's briefs",
+    "The illustrated Rulebook was written by Claude's own agents, put together by Codex, and laid out for tablets with sixteen chapter pictures by Gemini",
+    "One formula behind every card by Codex; the four styles of card text by Gemini",
+    "The Claw, The Shogun and The Clogger, their three powers and their sounds were built by Codex; Gemini drew them and their moves",
+    "A fair swing for every melee weapon, the Far zoom, the hero card displays and the big sheet for items on the floor were built by Gemini",
+    "The Heroes tab of the Collection, AI companions that follow the humans, and separate auto-aim and auto-fire were built by Codex",
+    "The countable shared deck, the backpack, act loot, the act bosses and the team purse bonuses were built by Codex",
+    "The Act Complete card and the four act seals were built by Gemini",
+    "The story of the hole was chosen among three blind proposals and put into the game's texts by Codex",
+    "Clearer rooms, with molten troughs and soft shadows, came from Gemini's mock-ups, built with Codex",
+    "Monster levels, eight automatic saves and eight slots, power rarities and the words Act, Floor and Room were built by Codex",
+    "The hole, the heroes' jump into it and the cutaway between floors were drawn by Gemini",
+    "The draw pile that reshuffles and the See the deck view were built by Codex",
     "Music made with Suno and ElevenLabs, sound effects with ElevenLabs or synthesized by the game, under the usage rights of the accounts used; see CREDITS.md",
     "Code under the MIT License; the music, sound effects and fonts keep their own rights",
     "Fonts: Lilita One (Juan Montoreano) and Nunito (The Nunito Project Authors), SIL Open Font License 1.1",
@@ -66,13 +78,13 @@
     "sections": [
       {
         "id": "le-jeu",
-        "title": "The twenty-stratum descent",
+        "title": "Four acts, twenty floors, one hole",
         "width": "full",
         "file": "presentation/le-jeu.md"
       },
       {
         "id": "heros",
-        "title": "Ten heroes to start with",
+        "title": "Thirteen heroes to start with",
         "width": "full",
         "file": "presentation/heros.md"
       },

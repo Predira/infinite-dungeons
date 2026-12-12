@@ -2,27 +2,22 @@
 
 ![Infinite Dungeons](art/cover.jpg)
 
-Head down a bottomless dungeon with your friends, through the Smoldering Crypt and the lava and furnaces of The Sunken Forge: smash skeletons and forge brutes, grab rarer and rarer weapons, bring down the Bone Colossus, the Ossuary Warden and The Forgemaster, then choose between leaving with your loot or going deeper.
+There's a hole. Something hums at the bottom. Head down with your friends through four acts and twenty floors: the Smoldering Crypt, The Sunken Forge, Toadstool Hollow, the Powder Magazine and Stillwater Bog, down to Rock Bottom, where a flying saucer missed its parking spot a thousand years ago. Captain Brain-in-a-Jar waits aboard. Beat him to win the campaign, then keep going if you like: the dungeon has no floor.
 
-The twenty-stratum campaign takes you farther, through Toadstool Hollow, the Powder Magazine and Stillwater Bog. At Rock Bottom, Captain Brain-in-a-Jar guards the last gate. Beat him to win the campaign, then take the stairs again if you like.
-
-- Up to 4 players on one screen, with keyboard, mouse or controllers, by finger on a phone or a tablet, or solo with AI companions.
+- Up to 4 players on one screen, with keyboard, mouse or controllers, by finger on a phone, a tablet or a folding phone, or solo with AI companions that follow you.
 - Runs in the browser. `index.html` is the whole game in one file: open it and play.
 - Installable on a phone, a tablet or a computer, and playable offline, from [the installable tablet edition](https://predira.github.io/infinite-dungeons/) (the branch `gh-pages` of this repository).
 - In English, and fully in French too (Options, Language).
-- The Sunken Forge is a content pack, on by default. You can switch it off in Options, under Packs.
-- Volte, a hero made for touch screens, is a pack too, off by default: switch it on in the same place.
-- In the pause, Character shows each hero of the run on one screen: life and numbers, weapon, armor, power and every card picked.
-- Builds matter deep down: every card belongs to a family, and 3, 6 or 9 ranks of one family unlock its tiers. Eighteen cards pay off in pairs, one setting a foe on fire or frosting it, the other profiting. Six difficulties, from Discovery to Nightmare, and auto-aim for every device.
-- Ten heroes to start with. The **Ferrywoman** hooks a foe and throws it, the **Bell Ringer** times three blows with two mismatched clappers, and the **Seamstress** parries with her thimble before lunging with her needle. **Sledge**, a quarry worker with a two-handed hammer, clears space with **Quarry Blow**. Pick cards from a shared deck and collect three pieces of a scroll to forge a Unique weapon.
+- Thirteen heroes to start with. The **Ferrywoman** hooks a foe and throws it, the **Bell Ringer** times his blows with two mismatched clappers, the **Seamstress** parries with her thimble. **The Claw**, **The Shogun** and **The Clogger** come with three powers each, on three buttons.
+- Builds matter: every card belongs to a family, and 3, 6 or 9 ranks of one family unlock its tiers. The team shares one deck per floor that you can open at any time: the draw pile, the hands, the discard pile, and what a reroll could bring you. Cards you leave or reroll wait in the discard pile until the next reshuffle.
+- Each act ends on a real boss, an **Act Complete** card, a whole hand of loot for every hero and one of four act seals. Monsters grow bigger as they level up; weapons and powers come in rarities.
+- Six difficulties, from Discovery to Nightmare, a calm **Normal** pace or **Turbo**, auto-aim and auto-fire for every device, eight automatic saves and eight slots of your own.
 
-Open the **Field guide** on the title screen or in the pause menu for the controls, cards, Duos, damage numbers and packs. Try your first Duo by exposing a monster with your power and letting a teammate land the next hit. The Duo banner shows who set it up and who finished it.
+Open the **Rulebook** on the title screen or in the pause menu: sixteen illustrated chapters, from first steps to families, the deck and the three-power heroes. The **Collection** keeps every card, weapon, power, armor, hero and monster you have met.
 
-**En français.** Dix héros peuvent partir dès le début. La **Batelière** accroche un monstre et le lance sur les autres. Le **Sonneur** frappe au rythme de ses deux battants. La **Retoucheuse** pare avec son dé et riposte à l’aiguille. Le **Guide de jeu**, à l’accueil ou en pause, explique ces gestes dans l’onglet **Mêlée**.
+**En français.** Treize héros, quatre actes, vingt étages et jusqu’à quatre joueurs sur le même écran. Un paquet partagé qu’on peut ouvrir à tout moment, des familles de cartes à monter, un vrai boss à la fin de chaque acte, puis toute l’équipe saute dans le trou. Le **Livre des règles**, à l’accueil ou en pause, explique tout en images.
 
-Designed and programmed by Claude, Anthropic's AI model. The Sunken Forge pack, and the engine pieces it needed, were built by Codex, an AI coding agent, from Claude's brief and reviewed by Claude, and so was the hero Volte. Codex also built the character sheet in the pause, which Claude laid out again. Codex also helped bring the Powder Magazine laboratory, Stillwater Bog, Rock Bottom and the final gates into play. Sledge, the bilingual Field guide and the new Duo effects were built by Codex.
-
-Codex built the Ferrywoman, Bell Ringer and Seamstress, including their melee techniques, animations and sound cues.
+Designed and programmed by Claude, Anthropic's AI model. Codex, an AI coding agent, built much of the engine and content from Claude's briefs (The Sunken Forge, Volte, the character sheet, the melee heroes, the three-power heroes, the deck, the backpack, the act bosses, the saves and the reshuffling draw pile), and Gemini, another AI agent, drew and built a good part of the rest (the Rulebook's tablet layout, the card text styles, the Act Complete card and its seals, the hole and the jump between floors). Claude reviewed everything that went in. The full list is in `LOB7-GAME.json`.
 
 ## Licence and credits
 
