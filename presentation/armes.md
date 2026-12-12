@@ -1,5 +1,7 @@
 Thirty-one weapons to find, two ways to hit. Here are the original fifteen. From afar with the **Repeater Bow**, the **Scatter Crossbow**, the **Rivet Crossbow**, the **Spark Caster** and the **Blowpipe**. Up close with the **Sword**, the **Axe**, the **Spear**, the **Mace**, the **Forge Gauntlets**, the **Glaive**, the **Forge Hammer**, the **Twin Daggers**, the **Scythe** and the **Flail**.
 
+Check the details for all **34 weapons** in the Collection. The Ranger’s arrows push a monster back 0.12 tiles each. Try pinning it against a wall with the **Billiards** card.
+
 Each has its own rhythm. The sword chains three blows, the axe sweeps wide, the spear reaches far, and the mace is slow but stuns what it hits and smashes right through a guard. The gauntlets jab fast and finish with a big one, the glaive slashes wide from far off, and the hammer is heavy: every blow that lands sends out a shockwave. The daggers cut four times in a breath, the last one twice as hard; the scythe reaps everything in front and to the sides; the flail swings a full circle around you. At range, a rivet goes through two more enemies, a spark jumps to two more nearby, and the blowpipe spits darts that bounce off once.
 
 Then there's the **Cast-Iron Skillet**, the **Gust Bellows** and the **Pinball Trombone**. Aboard the saucer at Rock Bottom, look for the **Sun-Cutter Beam**, the **Prism Gauntlet** and the **Hull-Welder Torch**. Three more never drop: The Claw's **Fairground Mallet**, The Shogun's **Dojo Sabre** and The Clogger's **Oak Clogs** come with their owners.

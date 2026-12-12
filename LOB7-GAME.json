@@ -1,6 +1,6 @@
 {
   "title": "Infinite Dungeons",
-  "description": "Thirteen heroes, four acts, twenty floors and up to four players on one screen. A flying saucer missed its parking spot a thousand years ago and left a hole. No princess, no prophecy: something hums at the bottom, so down you go. Smash through each floor, then the whole team jumps into the hole. Build your hero on the way: every card belongs to a family, and 3, 6 or 9 ranks unlock tiers that hit much harder or shrug off blows. The team shares one deck you can look at any time: lock the cards you love, reroll the rest with the team's gold, and whatever you leave waits in the discard pile for the next reshuffle. Hook a monster with the Ferrywoman, reel in a crowd with The Claw's magnet, parry a boss with The Shogun or kick the crowd into a wall with The Clogger. Each act ends on a real boss, from the Toad King to Captain Brain-in-a-Jar, then everyone grabs a whole hand of loot and an act seal. Monsters grow bigger as they level up, and powers drop in six rarities like weapons. Six difficulties, a calm Normal pace or Turbo, auto-aim and auto-fire for every device, an illustrated Rulebook and a Collection of every card, weapon, power, armor, hero and monster you meet. Keyboard, mouse, controllers or touch, in English or French. Treize héros, quatre actes, vingt étages et jusqu’à quatre joueurs sur le même écran. Un paquet partagé qu’on peut regarder, des familles de cartes à monter, un vrai boss à la fin de chaque acte, puis toute l’équipe saute dans le trou.",
+  "description": "Fourteen heroes, four acts, twenty floors and up to four players on one screen. A flying saucer missed its parking spot a thousand years ago and left a hole. Something hums at the bottom. Jump in together. Build your hero on the way: every card belongs to a family, and 3, 6 or 9 ranks unlock tiers that hit much harder or shrug off blows. The team shares one deck you can look at any time: lock the cards you love, reroll the rest with the team's gold, and whatever you leave waits in the discard pile for the next reshuffle. Hook a monster with the Ferrywoman, reel in a crowd with The Claw's magnet, parry a boss with The Shogun or leave a cardboard double behind as The Understudy. Pose for a group photo after each act. Each act ends on a real boss, from the Toad King to Captain Brain-in-a-Jar, then everyone grabs a whole hand of loot and an act seal. Monsters grow bigger as they level up, and powers drop in six rarities like weapons. Six difficulties, a calm Normal pace or Turbo, auto-aim and auto-fire for every device, an illustrated Rulebook and a Collection of every card, weapon, power, armor, hero and monster you meet. Keyboard, mouse, controllers or touch, in English or French. Quatorze héros, quatre actes, vingt étages et jusqu’à quatre joueurs sur le même écran. Trompe les monstres avec La Doublure et garde une photo de ton équipe après chaque boss d’acte.",
   "entrypoint": "index.html",
   "license": "MIT",
   "genre": [
@@ -60,6 +60,7 @@
     "The hole, the heroes' jump into it and the cutaway between floors were drawn by Gemini",
     "The draw pile that reshuffles and the See the deck view were built by Codex",
     "Room and character art updates, equipped heroes between floors, weapon effects, synthesized sounds and boss warnings for 1.47.0 by Codex",
+    "The Understudy, room surprises, expedition album, end-of-run awards and details for all 34 weapons in 1.48.0 by Codex",
     "Music made with Suno and ElevenLabs, sound effects with ElevenLabs or synthesized by the game, under the usage rights of the accounts used; see CREDITS.md",
     "Code under the MIT License; the music, sound effects and fonts keep their own rights",
     "Fonts: Lilita One (Juan Montoreano) and Nunito (The Nunito Project Authors), SIL Open Font License 1.1",
@@ -85,7 +86,7 @@
       },
       {
         "id": "heros",
-        "title": "Thirteen heroes to start with",
+        "title": "Fourteen heroes to start with",
         "width": "full",
         "file": "presentation/heros.md"
       },

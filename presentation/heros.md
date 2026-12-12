@@ -1,4 +1,4 @@
-Thirteen heroes are ready to play. Bring up to four of them into the dungeon together (two of the same still works, if you insist):
+Fourteen heroes are ready to play. Bring up to four of them into the dungeon together (two of the same still works, if you insist):
 
 - **Ranger**: quick and precise, he peppers everything with the **Repeater Bow**. His power, **Volley**, fires three rapid bursts of five bolts.
 - **Bastion**: solid as a wall, **Scatter Crossbow** in hand. His **Shockwave** knocks back everything that gets too close.
@@ -10,6 +10,7 @@ Thirteen heroes are ready to play. Bring up to four of them into the dungeon tog
 - **Seamstress** wears a metal thimble on her left hand. For **Backstitch**, face an incoming melee blow and press **Power** just before impact. After the parry, aim and press again to drive her needle through two enemies in a line.
 - **Bruiser**: fists first, questions later. She jabs fast with the **Forge Gauntlets**, her **Fist Flurry** throws six quick punches in front of her, and every melee kill gives her a short shield.
 - **Sparkler**: her **Spark Caster** shoots sparks that jump from one enemy to the next, and her **Discharge** sets off a close burst that leaps through the crowd.
+- **The Understudy** has survived twenty-seven deaths on stage. Hit **Power** to give her cardboard double the **Leading Role**. Small monsters chase it while she slips away with her **Scatter Crossbow**. One hit brings the house down. Bosses see through the act.
 
 Three more skip the rune hunt: they come with **three powers**, each on its own button from the first room.
 
@@ -19,13 +20,13 @@ Three more skip the rune hunt: they come with **three powers**, each on its own 
 
 They can pick up any weapon and keep their three powers on the same buttons; a rune they find stays on the floor for a teammate. Bruiser and Sparkler come from **The Sunken Forge**, The Claw from **The Fairground Troupe**, The Shogun and The Clogger from **The Basement Dojo**. Everyone has a **dodge** to slip through blows, and powers that recharge on their own.
 
-![The Claw, the Shogun and the Clogger, each casting their first power, with their weapon and power below](presentation/images/heros-3.webp)
+![The Claw, the Shogun, the Clogger and the Understudy, each casting their first power, with their weapon and power below](presentation/images/heros-3.webp)
 
 ![The Ferrywoman, the Bell Ringer, the Seamstress, Bruiser and Sparkler, each casting their power, with their weapon and power below](presentation/images/heros-2.webp)
 
 *The cards of the Ferrywoman, the Bell Ringer and the Seamstress list the Spear, Axe and Sword: in their hands these become the boat hook, the clappers and the needle.*
 
-Made for fingers on a tablet: **Volte**, the gliding duelist. Hold the dodge and she glides for up to a second, steered by your thumb around a foe; let go when the gold lights up behind its back, and she strikes it hard and gets her glide straight back. She comes as a pack: switch her on in **Options**, then **Packs**. Switch on **The Frostbitten Crypt Trapper** as well for the pickaxe-wielding **Trapper**. With both optional heroes, the full roster is fifteen.
+Made for fingers on a tablet: **Volte**, the gliding duelist. Hold the dodge and she glides for up to a second, steered by your thumb around a foe; let go when the gold lights up behind its back, and she strikes it hard and gets her glide straight back. She comes as a pack: switch her on in **Options**, then **Packs**. Switch on **The Frostbitten Crypt Trapper** as well for the pickaxe-wielding **Trapper**. With both optional heroes, the full roster is sixteen.
 
 ![The Ranger, Bastion, the Duelist, the Wizard and Sledge, each casting their power, with their weapon and power below](presentation/images/heros.webp)
 

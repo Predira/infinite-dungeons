@@ -15,6 +15,8 @@ The **Ferrywoman**, **Bell Ringer** and **Seamstress**, including their melee te
 
 Codex updated the room art, character details, optional outlines and the descent between floors for **1.47.0**. Codex also built the new attack animations, ground warnings and synthesized combat sounds.
 
+For **1.48.0**, Codex built The Understudy, the room surprises, the expedition album and the end-of-run awards, and added details for all 34 weapons in English and French.
+
 The game's code is under the MIT License (see `LICENSE`). What follows is bundled in `index.html` and keeps its own rights.
 
 ## Music
