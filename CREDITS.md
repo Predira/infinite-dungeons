@@ -13,6 +13,8 @@ Codex also helped complete the twenty-stratum campaign and built **Sledge**, the
 
 The **Ferrywoman**, **Bell Ringer** and **Seamstress**, including their melee techniques, models, animations and synthesized sound cues, were built by Codex.
 
+Codex updated the room art, character details, optional outlines and the descent between floors for **1.47.0**. Codex also built the new attack animations, ground warnings and synthesized combat sounds.
+
 The game's code is under the MIT License (see `LICENSE`). What follows is bundled in `index.html` and keeps its own rights.
 
 ## Music
