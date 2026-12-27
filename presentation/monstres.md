@@ -9,7 +9,7 @@ Now and then an **elite** stands out from the crowd: bigger, golden, tougher, an
 
 Meet the same monster deeper down and it may have **levelled up**: four levels, and you read them in its **size**. A level IV skeleton is about a quarter bigger than a level I, with more health and harder hits; only its footprint stays the same. The **bestiary** in the Collection lists every level and the floors where it shows up.
 
-And then there are the big ones. The **Bone Colossus** towers over you even far from the crypt, and the first one in each floor drops a **Rare** weapon for every hero. The **Ossuary Warden** guards the hole on the very first floor (he forgot why): three phases, armor that falls off and a temper that heats up.
+And then there are the big ones. Each world has its own **Colossus**. Meet the **Bone Colossus** in the crypt. In the forge, dodge the **Ladle Colossus** and its waves of molten metal. Watch for a ring of roots in Toadstool Hollow, three heavy stamps in the Powder Magazine and a spiral of geysers in Stillwater Bog. At Rock Bottom, the **Tractor Colossus** pulls you in with a magnet. The **Ossuary Warden** guards the hole on the very first floor (he forgot why): three phases, armor that falls off and a temper that heats up.
 
 ![The monsters of the crypt, with the Bone Colossus and the Ossuary Warden on either side](presentation/images/monstres.webp)
 

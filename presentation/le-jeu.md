@@ -10,15 +10,15 @@ The descent comes in **four acts of five floors**: **The Royal Basement**, **Hig
 
 A floor is:
 
-- an **Entrance** on the very first floor (deeper, a **Landing** in the crypt, **The Hoist** in the forge or **The Root Well** in the Hollow), then **six fights** to clear, room after room;
-- **cards** to pick and **chests** to open between fights: weapons, and **runes** that carry a new power;
+- an **Entrance** on the very first floor (deeper, a **Landing** in the crypt, **The Hoist** in the forge or **The Root Well** in the Hollow), then **four fights** to clear, room after room;
+- **cards** to pick after each fight, and **chests** after the first two: weapons, and **runes** that carry a new power;
 - two **riskier doors**, each leading to a **Vault** (in the forge, **The Ingot Hoard** or **The Slag Pit**; in the Hollow, **The Jar Stash** or **The Nest**): a tougher fight, then a chest (an Uncommon weapon, a bonus and some gold) and a card to pick;
 - a **Sanctuary** that patches you up (**The Hearth** in the forge, **The Spring** in the Hollow);
 - and to finish, a door fight against a guardian: the crypt's **Ossuary Warden** on the first floor, the **Trial** on the second, **The Forgemaster** deeper in the forge, **The Toad King** in his own court.
 
 Win that last room and two ways open: **Leave** with your loot and +40% score, or **Descend**: the whole team **jumps into the hole**, and a cutaway shows you sliding down to the next floor. At the end of an act, the boss says goodbye on an **Act Complete** card, hands out medals and stamps one of four **act seals** (Crown, Cooker, Alembic, Saucer) on your saves and in the Hall of Fame. Dinner's ready? **Save & stop here**.
 
-![The first floor of act 1, a crypt one, as the game rolls it: the Entrance, six fights, two Vaults, the Sanctuary, the Warden, then Leave or the hole down to the next floor](presentation/images/strate.webp)
+![The first floor of act 1, a crypt one, as the game rolls it: the Entrance, four fights, two Vaults, the Sanctuary, the Warden, then Leave or the hole down to the next floor](presentation/images/strate.webp)
 
 **Interrupted?** The game keeps your run as you go. **Load** on the title holds **eight automatic saves** (your last run and the entrances of the last seven floors) and **eight slots** of your own: **Keep** copies a save into a slot, and so does **Save** in the pause. Loading a floor entrance or a slot takes that run out of the rankings: no sneaking into the Hall of Fame. The pause also shows a **map** of the floor: the rooms you've won, the one you're in, and those still to find. And when a won room feels safer, the whole team can **go back** through the door it came in by, holding **Pick up**.
 
@@ -34,4 +34,4 @@ Everything you meet lands in the **Collection**: your **cards**, **weapons**, **
 
 It plays in the browser, with no account and nothing to install, on a computer or by finger on a phone, a tablet or a folding phone. The weapons you find, your saved runs and your high scores stay on your machine. The whole game is also in French: go to **Options**, then **Language**.
 
-**Want to keep it?** The same game also installs from [the installable tablet edition](https://predira.github.io/infinite-dungeons/?v=1.48.0), on a phone, a tablet or a computer: in your browser's menu, choose the option to install it (**Install app** in Chrome on Android; on an iPhone or an iPad, **Share**, then **Add to Home Screen**). It gets its own icon, opens without the browser's bars (full screen on Android) and plays even offline (on an iPhone or an iPad, open it once from its icon with internet first). Nothing else is downloaded: it's the same web page, kept by your browser, with no more access to your device than here. The installed game keeps its own saves.
+**Want to keep it?** The same game also installs from [the installable tablet edition](https://predira.github.io/infinite-dungeons/?v=1.55.0), on a phone, a tablet or a computer: in your browser's menu, choose the option to install it (**Install app** in Chrome on Android; on an iPhone or an iPad, **Share**, then **Add to Home Screen**). It gets its own icon, opens without the browser's bars (full screen on Android) and plays even offline (on an iPhone or an iPad, open it once from its icon with internet first). Nothing else is downloaded: it's the same web page, kept by your browser, with no more access to your device than here. The installed game keeps its own saves.

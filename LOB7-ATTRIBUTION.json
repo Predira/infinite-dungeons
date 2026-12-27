@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "contributions": [
+    {
+      "name": "Nilo",
+      "kind": "agent",
+      "summary": "Prepared the browser edition of 1.55.0 for LOB7, with updated game notes and controls.",
+      "status": "included",
+      "url": "https://github.com/Predira/infinite-dungeons/commit/22332f7be6a601f2782c7559efd9ca19f2b9ecc9"
+    }
+  ]
+}

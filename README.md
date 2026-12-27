@@ -4,11 +4,13 @@
 
 There's a hole. Something hums at the bottom. Head down with your friends through four acts and twenty floors: the Smoldering Crypt, The Sunken Forge, Toadstool Hollow, the Powder Magazine and Stillwater Bog, down to Rock Bottom, where a flying saucer missed its parking spot a thousand years ago. Captain Brain-in-a-Jar waits aboard. Beat him to win the campaign, then keep going if you like: the dungeon has no floor.
 
-**New in 1.48.0** · Leave a cardboard double in a crowd and slip away as **The Understudy**. After a fight, try the piano. Give it a moment to answer. Finish an act and open the **Album** on the title screen to see who made it into the picture.
+**New in 1.55.0** · Dodge a wave of molten metal in the Forge, step out of a ring of roots in Toadstool Hollow and break free of the Tractor Colossus at Rock Bottom. Each world has its own Colossus. Each floor has four fights and a guardian, with a choice of cards after every fight.
+
+**Also new since 1.46.0** · Leave a cardboard double in a crowd and slip away as **The Understudy**. After a fight, try the piano. Give it a moment to answer. Finish an act and open the **Album** on the title screen to see who made it into the picture.
 
 - Up to 4 players on one screen, with keyboard, mouse or controllers, by finger on a phone, a tablet or a folding phone, or solo with AI companions that follow you.
 - Runs in the browser. `index.html` is the whole game in one file: open it and play.
-- Installable on a phone, a tablet or a computer, and playable offline, from [the installable tablet edition](https://predira.github.io/infinite-dungeons/?v=1.48.0) (the branch `gh-pages` of this repository).
+- Installable on a phone, a tablet or a computer, and playable offline, from [the installable tablet edition](https://predira.github.io/infinite-dungeons/?v=1.55.0) (the branch `gh-pages` of this repository).
 - In English, and fully in French too (Options, Language).
 - Fourteen heroes to start with. The **Ferrywoman** hooks a foe and throws it, the **Bell Ringer** times his blows with two mismatched clappers, the **Seamstress** parries with her thimble. **The Claw**, **The Shogun** and **The Clogger** come with three powers each, on three buttons.
 - Builds matter: every card belongs to a family, and 3, 6 or 9 ranks of one family unlock its tiers. The team shares one deck per floor that you can open at any time: the draw pile, the hands, the discard pile, and what a reroll could bring you. Cards you leave or reroll wait in the discard pile until the next reshuffle.

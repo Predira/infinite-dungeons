@@ -1,6 +1,6 @@
 {
-  "title": "Infinite Dungeons",
-  "description": "Fourteen heroes, four acts, twenty floors and up to four players on one screen. A flying saucer missed its parking spot a thousand years ago and left a hole. Something hums at the bottom. Jump in together. Build your hero on the way: every card belongs to a family, and 3, 6 or 9 ranks unlock tiers that hit much harder or shrug off blows. The team shares one deck you can look at any time: lock the cards you love, reroll the rest with the team's gold, and whatever you leave waits in the discard pile for the next reshuffle. Hook a monster with the Ferrywoman, reel in a crowd with The Claw's magnet, parry a boss with The Shogun or leave a cardboard double behind as The Understudy. Pose for a group photo after each act. Each act ends on a real boss, from the Toad King to Captain Brain-in-a-Jar, then everyone grabs a whole hand of loot and an act seal. Monsters grow bigger as they level up, and powers drop in six rarities like weapons. Six difficulties, a calm Normal pace or Turbo, auto-aim and auto-fire for every device, an illustrated Rulebook and a Collection of every card, weapon, power, armor, hero and monster you meet. Keyboard, mouse, controllers or touch, in English or French. Quatorze héros, quatre actes, vingt étages et jusqu’à quatre joueurs sur le même écran. Trompe les monstres avec La Doublure et garde une photo de ton équipe après chaque boss d’acte.",
+  "title": "Infinite Dungeons · 1.55",
+  "description": "Face a different Colossus in every world and draft a card after every fight. Play as The Understudy, leave a cardboard double and slip away. Fourteen heroes, twenty floors and up to four players on one screen. English and French.",
   "entrypoint": "index.html",
   "license": "MIT",
   "genre": [
@@ -61,6 +61,7 @@
     "The draw pile that reshuffles and the See the deck view were built by Codex",
     "Room and character art updates, equipped heroes between floors, weapon effects, synthesized sounds and boss warnings for 1.47.0 by Codex",
     "The Understudy, room surprises, expedition album, end-of-run awards and details for all 34 weapons in 1.48.0 by Codex",
+    "Claude built the five-room floors, distinct Colossi and boss entrances. Codex updated the companion card choices and prepared the 1.55.0 LOB7 edition.",
     "Music made with Suno and ElevenLabs, sound effects with ElevenLabs or synthesized by the game, under the usage rights of the accounts used; see CREDITS.md",
     "Code under the MIT License; the music, sound effects and fonts keep their own rights",
     "Fonts: Lilita One (Juan Montoreano) and Nunito (The Nunito Project Authors), SIL Open Font License 1.1",
